@@ -1,0 +1,45 @@
+import BrandNavbar from "@/components/BrandNavbar";
+import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
+
+const Index = () => {
+  return (
+    <div className="min-h-screen bg-creme">
+      <BrandNavbar />
+      <main id="main" className="container mx-auto py-16">
+        <h1 className="font-display text-3xl md:text-4xl font-semibold text-center animate-fade-in">
+          JazzDojo
+        </h1>
+        <p className="text-center text-muted-foreground mt-2 mb-10">
+          Learn music like a language!
+        </p>
+
+        <section aria-labelledby="quick-actions" className="mx-auto max-w-xl">
+          <h2 id="quick-actions" className="sr-only">Quick actions</h2>
+          <div className="grid grid-cols-2 gap-4">
+            <Button variant="default" size="lg" className="h-14 rounded-xl" asChild>
+              <Link to="#" aria-label="Go to Lessons">Lessons</Link>
+            </Button>
+            <Button variant="default" size="lg" className="h-14 rounded-xl" asChild>
+              <Link to="#" aria-label="Open Create">Create</Link>
+            </Button>
+            <Button variant="default" size="lg" className="h-14 rounded-xl" asChild>
+              <Link to="#" aria-label="Open Community">Community</Link>
+            </Button>
+            <Button variant="default" size="lg" className="h-14 rounded-xl" asChild>
+              <Link to="#" aria-label="Open Settings">Settings</Link>
+            </Button>
+          </div>
+
+          <div className="mt-6 text-center">
+            <a href="mailto:hello@jazzdojo.app" className="story-link text-sm">
+              Contact us
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+  );
+};
+
+export default Index;
